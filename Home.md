@@ -1,7 +1,9 @@
 Welcome to the monero-response wiki!
 
-In this wiki we are collecting responses to misrepresentations of Monero in the media - including information and responses sent to them.
+In this wiki we are collecting responses to misrepresentations of Monero in the media - including information and responses sent out.
 
-You can help by fact-checking online "news" outlets and calling them out if they are misrepresenting information.
+You can help by fact-checking online "news" outlets and calling them out if they are misrepresenting information. Edit this wiki or go to the issues.
+
 Our current focus is on the [alleged 51% attack](https://riat.at/qubic-attack-on-xmr-monero-no-51-attack-proven/) on XMR Monero. 
 
+* 2025-08-18 [Bitcoinist] Monero Attack: Kraken Suspends XMR Deposits Until It Is ‘Safe’ 
