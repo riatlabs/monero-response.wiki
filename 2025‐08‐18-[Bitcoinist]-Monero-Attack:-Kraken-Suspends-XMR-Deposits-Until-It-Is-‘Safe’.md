@@ -7,7 +7,8 @@ We wanted to clarify that there has not been a 51% attack, and we urge you to co
 
 We have outlined other identified mistakes and errors in the article and urge you to please correct them:
 
-(1) Monero Attack: Kraken Suspends XMR Deposits Until It Is ‘Safe’
+Monero Attack: Kraken Suspends XMR Deposits Until It Is ‘Safe’
+https://bitcoinist.com/monero-51-attack-kraken-suspends-xmr-deposits/amp/
 
 * Kraken has already re-enabled deposits for XMR 3 days ago (the same day you wrote your article). If you are linking to the Kraken Status page, you might want to link directly to https://status.kraken.com/incidents/7ps8ws8hkym8 (this link goes directly to the incident).
 
